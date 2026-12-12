@@ -19,16 +19,15 @@ summary files in `results/` and `sim/jp_injury_counts_T5.npy`
 | `jp_raw/n03/` | MLIT National Land Numerical Information, administrative boundaries (N03, 2024) |
 | `stats19_uk/dft-road-casualty-statistics-collision-last-5-years.csv` | UK Department for Transport, STATS19 road safety open data: https://www.gov.uk/government/statistics/road-safety-data |
 
-`prep/02_layers.py` expects `data_root/jp_raw/accidents_ext.parquet`, one row per
-crash from the NPA main records with columns `pref, severity, year, daynight,
-acc_type, lat, lon` (latitude/longitude in decimal degrees; `severity` codes
-the fatal outcome as in the NPA codebook).
+`prep/00_load_accidents_ext.py` converts the NPA main records
+(`honhyo_<year>.csv`) into `data_root/jp_raw/accidents_ext.parquet`, one row per
+crash with decimal latitude and longitude; `prep/02_layers.py` reads this file.
 
 ## Pipeline
 
 Run every script from the repository root.
 
-1. `prep/01_roads.py`, `prep/02_layers.py`, `prep/03_master.py` — build the
+1. `prep/00_load_accidents_ext.py`, `prep/01_roads.py`, `prep/02_layers.py`, `prep/03_master.py` — build the
    1,044,435 500-m meshes (meshes with a road or a resident population) and the
    mesh-by-year crash table.
 2. `theory/robbins_check_jp.py`, `theory/robbins_bootstrap_jp.py`,
