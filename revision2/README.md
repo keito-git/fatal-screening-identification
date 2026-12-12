@@ -10,6 +10,7 @@ The convex steps need `cvxpy` and `clarabel` (see `requirements.txt`).
 | `revision2/bopt/compute_B.py`, `crossfit_B.py` | best history-based capture B, cross-fitted rule | Table "A, B, C" |
 | `revision2/bopt/uncertainty_A.py` | prefecture block bootstrap, predictive interval of realized capture | Section 6.1 |
 | `revision2/ident/export_asimov.py PMAX T'` | expected-data model for a T'-year history | Table 6 |
+| `revision2/ident/asimov_separation.py` | expected-data likelihood-ratio statistics | Table 6 |
 | `revision2/sens/sens_grid.py VARIANT [save]` | nested grid refinements (finer p, 158/314 rate points, 2× rate cap) | Robustness |
 | `revision2/nonstat/sim_drift.py`, `lag_cov.py` | year effect vs unit drift; lag-moment check by crash type | Appendix C |
 | `revision2/uk_abc/export_uk.py PMAX SIZE`, `abc_point.py TAG` | British bivariate model and A, B, C | Section 5 |
