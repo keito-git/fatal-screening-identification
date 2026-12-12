@@ -1,0 +1,56 @@
+{
+ "T1_k0.01": {
+  "surrogate_robbins": 0.1777565036709871,
+  "surrogate_realized2024": 0.1730250710322739,
+  "own_robbins": 0.037852276552674084,
+  "own_realized2024": 0.04011921628353377
+ },
+ "T1_k0.05": {
+  "surrogate_robbins": 0.4771857977380675,
+  "surrogate_realized2024": 0.4561174701922688,
+  "own_robbins": 0.07672693204549533,
+  "own_realized2024": 0.07890227825187585
+ },
+ "T1_k0.1": {
+  "surrogate_robbins": 0.6132806316448693,
+  "surrogate_realized2024": 0.5980186466920572,
+  "own_robbins": 0.1253202514115219,
+  "own_realized2024": 0.12738110571230343
+ },
+ "T3_k0.01": {
+  "surrogate_robbins": 0.18168297025481023,
+  "surrogate_realized2024": 0.17805057510528988,
+  "own_robbins": 0.06892269766292287,
+  "own_realized2024": 0.07446808124671676
+ },
+ "T3_k0.05": {
+  "surrogate_robbins": 0.4845527655291578,
+  "surrogate_realized2024": 0.47237806385476516,
+  "own_robbins": 0.10654198260583506,
+  "own_realized2024": 0.11186331028725348
+ },
+ "T3_k0.1": {
+  "surrogate_robbins": 0.6518505372675709,
+  "surrogate_realized2024": 0.6420261711253171,
+  "own_robbins": 0.15356608878447534,
+  "own_realized2024": 0.15860734658792436
+ },
+ "T5_k0.01": {
+  "surrogate_robbins": 0.17463371881928513,
+  "surrogate_realized2024": 0.1799695590327169,
+  "own_robbins": 0.08330643105289755,
+  "own_realized2024": 0.09067274099819925
+ },
+ "T5_k0.05": {
+  "surrogate_robbins": 0.48017545518185784,
+  "surrogate_realized2024": 0.4771040423368061,
+  "own_robbins": 0.13555129542411964,
+  "own_realized2024": 0.14393291784559145
+ },
+ "T5_k0.1": {
+  "surrogate_robbins": 0.6616728777960704,
+  "surrogate_realized2024": 0.6539062634501375,
+  "own_robbins": 0.18104859566495546,
+  "own_realized2024": 0.18898908006424453
+ }
+}

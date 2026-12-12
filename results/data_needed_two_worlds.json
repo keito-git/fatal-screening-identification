@@ -1,0 +1,32 @@
+{
+ "5": {
+  "KL_per_mesh": 4.4837177665033834e-06,
+  "E2logLR_at_Japan_N": 9.365903530915922,
+  "meshes_needed_crit": 428327.5843871184,
+  "meshes_needed_80power": 874274.4758122904
+ },
+ "10": {
+  "KL_per_mesh": 9.150606879543943e-05,
+  "E2logLR_at_Japan_N": 191.14428192472954,
+  "meshes_needed_crit": 20987.679017150782,
+  "meshes_needed_80power": 42838.68875148714
+ },
+ "20": {
+  "KL_per_mesh": 0.0023073548026321888,
+  "E2logLR_at_Japan_N": 4819.7642265743,
+  "meshes_needed_crit": 832.3383979824551,
+  "meshes_needed_80power": 1698.9151367306554
+ },
+ "50": {
+  "KL_per_mesh": 0.04322296166474787,
+  "E2logLR_at_Japan_N": 90287.14793264189,
+  "meshes_needed_crit": 44.43240180754057,
+  "meshes_needed_80power": 90.69253584251966
+ },
+ "100": {
+  "KL_per_mesh": 0.20081702092403017,
+  "E2logLR_at_Japan_N": 419480.6504975789,
+  "meshes_needed_crit": 9.563432378207285,
+  "meshes_needed_80power": 19.520257705062512
+ }
+}

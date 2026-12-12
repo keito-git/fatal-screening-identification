@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=1.5
+pyarrow
+matplotlib>=3.7
+cvxpy>=1.4
+clarabel
+scs
+geopandas
+shapely
+orjson
