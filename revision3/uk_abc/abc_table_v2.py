@@ -13,7 +13,10 @@ for nmset, pm, tag, T in runs:
     P = np.where(P < 1e-12, 0, P); nb = P.shape[0] // 6; ymax_cell = nb - 1
     ws = {'mle': L.mle(P, n)}
     for g in ['gap_min', 'gap_max']:
-        ws[g] = np.load(f'ident/cert_world_jp_{g}_{pm}{tag}_q3.841.npy', allow_pickle=True)[2]
+        fa = f'ident/cert_world_jp_{g}_{pm}{tag}_afix_q3.841.npy'   # range ends from the corrected run, if present
+        fo = f'ident/cert_world_jp_{g}_{pm}{tag}_q3.841.npy'
+        import os; ws[g] = np.load(fa if os.path.exists(fa) else fo, allow_pickle=True)[2]
+        print('world', g, fa if os.path.exists(fa) else fo)
     for g, w in ws.items():
         tot = r @ w
         def bud(y, f): return float((poisson.sf(y, T * al) + f * poisson.pmf(y, T * al)) @ w)
