@@ -42,6 +42,33 @@ Run every script from the repository root.
 7. `theory/surrogate_tradeoff_sim.py` — injury-count versus fatal-count rule (Appendix B).
 8. `figures/fig1_overview.py`, `figures/fig2_two_worlds.py` — Figures 1 and 2.
 
+## Reproducing the tables and figures of the current manuscript
+
+Table and figure numbers below follow the current manuscript. They supersede the numbers in
+the pipeline list above, in `revision2/README.md`, `revision3/README.md` and in script
+docstrings, which refer to earlier versions. Copy the scripts of `revision2/` and `revision3/`
+to the repository root (`revision3/` last, so that its versions win) and run them from the root.
+The rule shares of current performance A use the corrected definition in `revision3/README.md`.
+
+| Manuscript item | Steps |
+|---|---|
+| Table 1 | `theory/counterexample_rho.py` |
+| Tables 3 and 4 | `theory/robbins_check_v2.py`; intervals: `theory/robbins_bootstrap_jp_v2.py` |
+| Table 5 (Proposition 5, bound on B − A) | without a mixture model: `bopt/ba_bound.py {jp,jp2km,uk2000} [q]` (q = 0 gives the plug-in column); over the likelihood set: `bopt/ba_bound_wq.py _full_afix 5 30 0` (and `_uk2000_afix 2 45 3`); threshold classes: `bopt/check_threshold_wq.py TAG T YLO YHI` |
+| Table 6 (ranges of A, C, C − A) | for PMAX in 0.05, 0.1, 0.2, 1.0: `ident/export_model_jp.py PMAX full`, `ident/fix_a.py _full 5 ident/model_jp_pmaxPMAX_full.npz`, `ident/run_cert_jp.py PMAX 3.841 _full_afix`. Finer fatal-share grid: `sens/sens_grid.py finep save`, `ident/fix_a.py _finep 5`, `ident/run_cert_jp.py 0.1 3.841 _finep_afix` |
+| Figure 2 | `figures/fig2_two_worlds_v3.py` (needs the PMAX = 0.1 run of Table 6) |
+| Table 7 (A, B, C) | `uk_abc/export_uk.py PMAX SIZE`, then `uk_abc/abc_table_v2.py` |
+| Table 8 (expected likelihood-ratio statistic) | `ident/export_asimov.py 0.1 T'` for T' = 5, 10, 20, then `ident/asimov_separation_afix.py` |
+| Table 9 (aggregated vs full table) | `ident/export_model_jp.py 1.0`, `ident/fix_a_agg.py 1.0`, `ident/run_cert_jp.py 1.0 3.841 _afix` |
+| Table 10 | `sim/sim_asymmetry.py 1` |
+| Table 11 | `sim2d/sim2d_coverage.py COND R0 R1 [N]` |
+| Table 12 | `bopt/ba_bound_sim.py WORLD NREP SEED` for WORLD in mle, gap_min, gap_max, spread |
+| Table 13 | `theory/surrogate_tradeoff_sim.py` |
+| Table 14 | `nonstat/lag_cov_v2.py`, `nonstat/sim_drift_v2.py` |
+| Figure 1 | `figures/fig1_overview.py` |
+
+The result files of these runs are in `results/` (first version), `revision2/` and `revision3/results/` (current values).
+
 ## Environment
 
 Python 3.11. See `requirements.txt`. The convex programs use CVXPY with the
