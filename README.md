@@ -59,6 +59,7 @@ The rule shares of current performance A use the corrected definition in `revisi
 | Figure 2 | `figures/fig2_two_worlds_v3.py` (needs the PMAX = 0.1 run of Table 6) |
 | Table 7 (A, B, C) | `uk_abc/export_uk.py PMAX SIZE`, then `uk_abc/abc_table_v2.py` |
 | Table 8 (expected likelihood-ratio statistic) | `ident/export_asimov.py 0.1 T'` for T' = 5, 10, 20, then `ident/asimov_separation_afix.py` |
+| Section 5.4, ten-year range on expected data | `ident/export_asimov.py 0.1 10`, then `ident/run_cert_jp.py 0.1 3.841 _asimovT10` (about 68 hours) |
 | Table 9 (aggregated vs full table) | `ident/export_model_jp.py 1.0`, `ident/fix_a_agg.py 1.0`, `ident/run_cert_jp.py 1.0 3.841 _afix` |
 | Table 10 | `sim/sim_asymmetry.py 1` |
 | Table 11 | `sim2d/sim2d_coverage.py COND R0 R1 [N]` |
