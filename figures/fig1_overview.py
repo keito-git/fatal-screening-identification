@@ -56,12 +56,12 @@ def load():
 
 
 def main():
-    W, H = 6.3, 4.25
+    W, H = 6.3, 3.97
     fig = plt.figure(figsize=(W, H))
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(0, H); ax.set_axis_off()
     h = load()
-    L, R, gap = 0.03, W - 0.03, 0.30
-    ha_ = 1.72
+    L, R, gap = 0.03, W - 0.03, 0.24
+    ha_ = 1.60
     ya = H - 0.03 - ha_
     yb, hb = 0.03, ya - gap - 0.03
     panel(ax, L, ya, R - L, ha_, 'a', 'Crash history and the latent-rate model')
@@ -72,7 +72,7 @@ def main():
     panel(ax, xs[2], yb, cwid, hb, 'd', 'History length needed')
 
     # ---------------- (a) ----------------
-    top = ya + ha_ - 0.30
+    top = ya + ha_ - 0.26
     iy0, ix0, s = WIN
     w = h[(h.iy >= iy0) & (h.iy < iy0 + s) & (h.ix >= ix0) & (h.ix < ix0 + s)]
     g = 1.12; gx = L + 0.12; gy = top - g - 0.02
@@ -163,7 +163,7 @@ def main():
             ax.plot([ba, ba, bb, bb], [yy + 0.04, yy, yy, yy + 0.04], color=INK, lw=0.7)
             ax.text((ba + bb) / 2, yy - 0.04, lab, fontsize=FSS, ha='center', va='top', color=INK)
 
-    x0 = xs[0]; top = yb + hb - 0.32
+    x0 = xs[0]; top = yb + hb - 0.30
     ax.text(x0 + 0.10, top - 0.02, 'Robbins-type identity', fontsize=FS, fontweight='bold', va='top')
     cs = 0.15; gx0 = x0 + 0.24; gy0 = top - 0.27 - 3 * cs
     for fv in range(3):
@@ -178,9 +178,9 @@ def main():
     ex = gx0 + 5 * cs + 0.10
     ax.text(ex, gy0 + 1.5 * cs, r'$\mu_{yf} = \dfrac{(f+1)\,P_{y+1,f+1}}{T}$', fontsize=FS, va='center')
     # rules
-    ry = gy0 - 0.24
+    ry = gy0 - 0.23
     ax.text(x0 + 0.10, ry, 'current rule $s(y)$: top $k$ by $y$', fontsize=FSS, va='center')
-    ax.text(x0 + 0.10, ry - 0.17, 'best rule: top $k$ by $\\mu_{yf}/P_{yf}$', fontsize=FSS, va='center')
+    ax.text(x0 + 0.10, ry - 0.16, 'best rule: top $k$ by $\\mu_{yf}/P_{yf}$', fontsize=FSS, va='center')
     nl0, nl1 = x0 + 0.20, x0 + cwid - 0.20
     nly = yb + 0.36
     pa, pb = nl0 + 0.62 * (nl1 - nl0), nl0 + 0.72 * (nl1 - nl0)
@@ -202,7 +202,7 @@ def main():
         a.set_xlim(np.log(0.015), np.log(4)); a.set_ylim(-0.005, 0.15)
         a.set_xlabel('rate $\\lambda$', fontsize=FSS, labelpad=1); a.set_ylabel('share $p$', fontsize=FSS, labelpad=1)
         ax.text(px + pw / 2, py + ph + 0.04, lab, fontsize=FS, color=c, ha='center', va='bottom', fontweight='bold')
-    fy = top - 0.95
+    fy = top - 0.92
     ax.text(x0 + cwid / 2, fy, 'both in $\\mathcal{W}_q$: they fit $n_{yf}$ equally well', fontsize=FSS,
             ha='center', va='center')
     ax.text(x0 + cwid / 2, fy - 0.16, 'ceiling $C$: top $k$ by $r = \\lambda p$', fontsize=FSS, ha='center',
@@ -214,7 +214,7 @@ def main():
 
     # ---------------- (d) data needed ----------------
     x0 = xs[2]
-    bx, bw, bh = x0 + 0.36, cwid - 0.52, 0.98
+    bx, bw, bh = x0 + 0.36, cwid - 0.52, 0.90
     by = yb + 0.40
     a = small_axes(fig, W, H, bx, by, bw, bh)
     Tp = np.array([5, 10, 20])
