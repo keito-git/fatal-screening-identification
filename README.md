@@ -61,11 +61,11 @@ The rule shares of current performance A use the corrected definition in `revisi
 | Table 8 (expected likelihood-ratio statistic) | `ident/export_asimov.py 0.1 T'` for T' = 5, 10, 20, then `ident/asimov_separation_afix.py` |
 | Section 5.4, ten-year range on expected data | `ident/export_asimov.py 0.1 10`, then `ident/run_cert_jp.py 0.1 3.841 _asimovT10` (about 68 hours) |
 | Table 9 (aggregated vs full table) | `ident/export_model_jp.py 1.0`, `ident/fix_a_agg.py 1.0`, `ident/run_cert_jp.py 1.0 3.841 _afix` |
-| Table 10 | `sim/sim_asymmetry.py 1` |
-| Table 11 | `sim2d/sim2d_coverage.py COND R0 R1 [N]` |
-| Table 12 | `bopt/ba_bound_sim.py WORLD NREP SEED` for WORLD in mle, gap_min, gap_max, spread |
-| Table 13 | `theory/surrogate_tradeoff_sim.py` |
-| Table 14 | `nonstat/lag_cov_v2.py`, `nonstat/sim_drift_v2.py` |
+| Table A.1 | `sim/sim_asymmetry.py 1` |
+| Table A.2 | `sim2d/sim2d_coverage.py COND R0 R1 [N]` |
+| Table A.3 | `bopt/ba_bound_sim.py WORLD NREP SEED` for WORLD in mle, gap_min, gap_max, spread |
+| Table B.1 | `theory/surrogate_tradeoff_sim.py` |
+| Table C.1 | `nonstat/lag_cov_v2.py`, `nonstat/sim_drift_v2.py` |
 | Figure 1 | `figures/fig1_overview.py` (the map in panel (a) uses `data_root/jp_mesh/`; panels (b)–(d) are schematic) |
 
 The result files of these runs are in `results/` (first version), `revision2/` and `revision3/results/` (current values).
